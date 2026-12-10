@@ -9,6 +9,8 @@ dist-ssr/
 *.tsbuildinfo
 
 # Local env & logs
+.env
+.env.*
 *.local
 npm-debug.log*
 yarn-debug.log*

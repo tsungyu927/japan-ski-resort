@@ -1,34 +1,34 @@
-# Japan Ski Resort（日本滑雪場互動地圖誌）
+# Japan Ski Resort (Interactive Ski Resort Map)
 
-以 **React 18 + TypeScript + Tailwind CSS + MapLibre GL JS × OpenFreeMap** 打造的深色機能風日本滑雪場互動地圖誌（目前收錄越後湯澤六大雪場，採資料與邏輯分離設計，方便持續擴充更多日本雪場）。
+A dark technical-style interactive Japan ski resort map guide built with **React 18 + TypeScript + Tailwind CSS + MapLibre GL JS × OpenFreeMap** (currently featuring six major resorts in Echigo-Yuzawa, designed with separated data and logic for easy expansion to more Japanese ski resorts).
 
-## 功能特色
+## Features
 
-- **真實向量地圖（免 API Key）**：整合 MapLibre GL JS 與 OpenFreeMap（支援 `峽灣` / `暗夜` / `地形` 與 `標準 OSM` 圖磚切換），含同源 `maplibre-gl-csp-worker.js` 支援。
-- **縮放自動顯示動態雪道＆場內設施**：放大至雪場範圍（或點擊詳情頁按鈕一鍵縮放涵蓋整座雪場）即自動呈現依難易度著色的真實雪道、纜車虛線與場內設施圖釘（`餐廳` / `廁所` / `醫療` / `租借` / `接駁`），皆支援點擊彈窗與圖層篩選。
-- **雪場規格總覽表＋並排 PK**：支援依接駁時間、參考票價、S-Turn 評等排序、篩選夜滑，以及任選 2–3 座雪場並排對照。
-- **行前與單板練功檢查清單**：內建裝備檢查表與通用避坑提醒，支援新增／刪除個人自訂項目並自動保存於瀏覽器 `localStorage`。
-- **響應式設計**：桌機為左右分割面板；手機為全螢幕地圖搭配 Google Maps 風格三段式底部滑動抽屜。
+- **Real Vector Maps (No API Key Required)**: Integrates MapLibre GL JS with OpenFreeMap (supporting `Fiord` / `Dark` / `Liberty` vector styles and standard `OSM` raster tile switching), including same-origin `maplibre-gl-csp-worker.js` support.
+- **Auto-Revealing Dynamic Ski Trails & On-Mountain Facilities on Zoom**: Zooming into a resort area (or clicking the one-click fit button in the inspector) automatically displays difficulty-colored trails, dashed aerialway lift lines, and facility POI pins (`Restaurant` / `Restroom` / `Medical` / `Rental` / `Shuttle`), all supporting interactive popups and layer filtering.
+- **Resort Spec Overview Table & Side-by-Side PK**: Supports sorting by shuttle time, reference ticket price, or S-Turn rating, filtering by night skiing, and comparing any 2–3 resorts side by side.
+- **Pre-Trip & Snowboard Practice Checklist**: Built-in gear checklist and general evergreen tips, supporting adding/deleting custom personal items automatically persisted in browser `localStorage`.
+- **Responsive Design**: Split-pane layout on desktop; full-screen map paired with a Google Maps-style 3-state bottom sheet on mobile.
 
-## 快速啟動
+## Quick Start
 
 ```bash
 npm install
 npm run dev
 ```
 
-建置正式靜態檔（輸出至 `dist/`，可直接部署至 GitHub Pages、Vercel 或 Cloudflare Pages）：
+Build production static files (output to `dist/`, ready to deploy directly to GitHub Pages, Vercel, or Cloudflare Pages):
 
 ```bash
 npm run build
 npm run preview
 ```
 
-## 資料與邏輯架構（如何新增雪場）
+## Data & Architecture (How to Add a Resort)
 
-所有雪場與頁面設定皆集中於 `src/data/`，元件與邏輯（`src/lib/`、`src/hooks/`、`src/components/`）不含任何寫死的雪場 ID：
+All resort and site configurations are centralized in `src/data/`, while components and logic (`src/lib/`, `src/hooks/`, `src/components/`) contain no hardcoded resort IDs:
 
-- `src/data/resorts.json`：雪場基本資料、座標、營業時間、雪票、接駁、租借與 S-Turn 攻略。新增一座雪場只需在陣列尾端加入一筆物件即可自動顯示於地圖、比較表與 PK。
-- `src/data/trails.json`：各雪場動態雪道（`runs`）、纜車（`lifts`）、場內設施圖釘（`pois`）與涵蓋範圍（`boundsByResort`）。
-- `src/data/siteConfig.json`：網站標題、雪季標籤、中心交通樞紐與預設地圖視角。
-- `src/data/checklist.json`：預設行前檢查清單與行前通用提醒。
+- `src/data/resorts.json`: Basic resort info, coordinates, operating hours, lift tickets, shuttles, rentals, and S-Turn strategy. To add a new resort, simply append an object to the array and it will automatically appear on the map, comparison table, and PK view.
+- `src/data/trails.json`: Dynamic ski trails (`runs`), lifts (`lifts`), on-mountain facility POI pins (`pois`), and resort bounding boxes (`boundsByResort`).
+- `src/data/siteConfig.json`: Site title, season tag, central transit hub, and default map viewport.
+- `src/data/checklist.json`: Default pre-trip checklist items and general pre-trip tips.
