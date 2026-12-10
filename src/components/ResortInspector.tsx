@@ -389,7 +389,7 @@ export const ResortInspector: React.FC<ResortInspectorProps> = ({
               標高 {resort.elevation}
             </span>
           </div>
-          <div className="h-2.5 w-full rounded-full overflow-hidden flex bg-obsidian border border-slate-400/15">
+          <div className="h-2.5 w-full rounded-full overflow-hidden flex bg-obsidian border border-slate-400/25">
             <div
               style={{ width: `${diff.beginner}%` }}
               className="bg-[#22C55E]"
@@ -397,12 +397,12 @@ export const ResortInspector: React.FC<ResortInspectorProps> = ({
             />
             <div
               style={{ width: `${diff.intermediate}%` }}
-              className="bg-[#38BDF8]"
+              className="bg-[#EF4444]"
               title={`中級 ${diff.intermediate}%`}
             />
             <div
               style={{ width: `${diff.advanced}%` }}
-              className="bg-[#64748B]"
+              className="bg-[#111827]"
               title={`高級 ${diff.advanced}%`}
             />
           </div>
@@ -412,11 +412,11 @@ export const ResortInspector: React.FC<ResortInspectorProps> = ({
               {diff.beginner}% 初級
             </span>
             <span className="flex items-center gap-1.5">
-              <span className="w-2 h-2 rounded-full bg-[#38BDF8]" />
+              <span className="w-2 h-2 rounded-full bg-[#EF4444]" />
               {diff.intermediate}% 中級
             </span>
             <span className="flex items-center gap-1.5">
-              <span className="w-2 h-2 rounded-full bg-[#64748B]" />
+              <span className="w-2 h-2 rounded-full bg-[#111827] border border-slate-300/60" />
               {diff.advanced}% 高級
             </span>
           </div>

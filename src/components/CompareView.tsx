@@ -197,13 +197,13 @@ export const CompareView: React.FC<CompareViewProps> = ({
                         <span className="block text-[10px] text-slate-400">{r.shortNightSub}</span>
                       </td>
                       <td className="py-3.5 px-3">
-                        <div className="h-2 w-24 rounded-full overflow-hidden flex bg-obsidian">
+                        <div className="h-2 w-24 rounded-full overflow-hidden flex bg-obsidian border border-slate-400/25">
                           <div style={{ width: `${diff.beginner}%` }} className="bg-[#22C55E]" />
                           <div
                             style={{ width: `${diff.intermediate}%` }}
-                            className="bg-[#38BDF8]"
+                            className="bg-[#EF4444]"
                           />
-                          <div style={{ width: `${diff.advanced}%` }} className="bg-[#64748B]" />
+                          <div style={{ width: `${diff.advanced}%` }} className="bg-[#111827]" />
                         </div>
                         <div className="text-[10px] font-mono text-slate-400 mt-1 tnum">
                           {diff.beginner}% / {diff.intermediate}% / {diff.advanced}%

@@ -234,7 +234,21 @@ export const SkiMap: React.FC<SkiMapProps> = ({
       TRAIL_DIFFICULTY_META.advanced.color,
       'freeride',
       TRAIL_DIFFICULTY_META.freeride.color,
-      '#38BDF8',
+      TRAIL_DIFFICULTY_META.intermediate.color,
+    ];
+
+    const difficultyGlowColorExpr: maplibregl.ExpressionSpecification = [
+      'match',
+      ['get', 'difficulty'],
+      'easy',
+      TRAIL_DIFFICULTY_META.easy.color,
+      'intermediate',
+      TRAIL_DIFFICULTY_META.intermediate.color,
+      'advanced',
+      '#E2E8F0',
+      'freeride',
+      TRAIL_DIFFICULTY_META.freeride.color,
+      TRAIL_DIFFICULTY_META.intermediate.color,
     ];
 
     if (!map.getLayer('ski-runs-glow')) {
@@ -245,9 +259,9 @@ export const SkiMap: React.FC<SkiMapProps> = ({
         minzoom: TRAIL_REVEAL_ZOOM,
         layout: { 'line-cap': 'round', 'line-join': 'round' },
         paint: {
-          'line-color': difficultyColorExpr,
+          'line-color': difficultyGlowColorExpr,
           'line-width': ['interpolate', ['linear'], ['zoom'], 12.8, 7, 15, 11],
-          'line-opacity': 0.24,
+          'line-opacity': ['match', ['get', 'difficulty'], 'advanced', 0.65, 0.24],
         },
       });
     }
@@ -363,13 +377,16 @@ export const SkiMap: React.FC<SkiMapProps> = ({
         const meta = TRAIL_DIFFICULTY_META[diffKey];
         const isLit = props.lit === true || props.lit === 'true';
 
+        const badgeStyle = `background:${meta.color};color:${meta.textColor};${meta.borderColor ? `border:1px solid ${meta.borderColor};` : ''
+          }`;
+
         activePopupRef.current?.remove();
         activePopupRef.current = new maplibregl.Popup({ offset: 12, closeButton: true })
           .setLngLat(e.lngLat)
           .setHTML(`
             <div class="space-y-1.5">
               <div class="flex items-center gap-2">
-                <span class="px-2 py-0.5 rounded text-[10px] font-black text-[#0C1117]" style="background:${meta.color}">${escapeHtml(meta.label)}雪道</span>
+                <span class="px-2 py-0.5 rounded text-[10px] font-black" style="${badgeStyle}">${escapeHtml(meta.label)}雪道</span>
                 ${isLit ? '<span class="px-1.5 py-0.5 rounded bg-glacier/20 text-glacier text-[10px] font-bold">夜間照明</span>' : ''}
               </div>
               <div class="text-sm font-black text-white">${escapeHtml(props.name || '雪道')}</div>
@@ -697,11 +714,10 @@ export const SkiMap: React.FC<SkiMapProps> = ({
                 type="button"
                 data-nav-view={item.key}
                 onClick={() => onChangeView(item.key)}
-                className={`px-3 py-1.5 rounded-lg text-xs transition-all whitespace-nowrap ${
-                  isActive
+                className={`px-3 py-1.5 rounded-lg text-xs transition-all whitespace-nowrap ${isActive
                     ? 'bg-safety text-obsidian font-black'
                     : 'text-slate-300 font-bold hover:text-white'
-                }`}
+                  }`}
               >
                 {item.label}
               </button>
@@ -736,9 +752,8 @@ export const SkiMap: React.FC<SkiMapProps> = ({
                 type="button"
                 data-filter={item.key}
                 onClick={() => onChangeFilter(item.key)}
-                className={`px-2.5 py-1 rounded-lg text-[11px] font-bold transition-colors ${
-                  active ? 'bg-safety text-obsidian' : 'text-slate-300 hover:text-white'
-                }`}
+                className={`px-2.5 py-1 rounded-lg text-[11px] font-bold transition-colors ${active ? 'bg-safety text-obsidian' : 'text-slate-300 hover:text-white'
+                  }`}
               >
                 {item.mobileLabel}
               </button>
@@ -768,15 +783,21 @@ export const SkiMap: React.FC<SkiMapProps> = ({
                 <Layers className="w-3.5 h-3.5" />
                 雪道圖層已啟用
               </span>
-              {(Object.keys(TRAIL_DIFFICULTY_META) as TrailDifficulty[]).map((key) => (
-                <span key={key} className="flex items-center gap-1 text-slate-300">
-                  <span
-                    className="w-3 h-1 rounded-full"
-                    style={{ background: TRAIL_DIFFICULTY_META[key].color }}
-                  />
-                  {TRAIL_DIFFICULTY_META[key].label}
-                </span>
-              ))}
+              {(Object.keys(TRAIL_DIFFICULTY_META) as TrailDifficulty[]).map((key) => {
+                const meta = TRAIL_DIFFICULTY_META[key];
+                return (
+                  <span key={key} className="flex items-center gap-1 text-slate-300">
+                    <span
+                      className="w-3 h-1.5 rounded-full"
+                      style={{
+                        background: meta.color,
+                        boxShadow: meta.borderColor ? `0 0 0 1px ${meta.borderColor}` : undefined,
+                      }}
+                    />
+                    {meta.label}
+                  </span>
+                );
+              })}
               <span className="flex items-center gap-1 text-amber-300">
                 <span className="w-3 border-t-2 border-dashed border-amber-300" />
                 纜車
@@ -795,11 +816,10 @@ export const SkiMap: React.FC<SkiMapProps> = ({
                   type="button"
                   data-poi-toggle={cat}
                   onClick={() => togglePoiCategory(cat)}
-                  className={`px-2 py-0.5 rounded-md text-[11px] font-bold border transition-all flex items-center gap-1 ${
-                    on
+                  className={`px-2 py-0.5 rounded-md text-[11px] font-bold border transition-all flex items-center gap-1 ${on
                       ? 'bg-tile text-white border-slate-400/35'
                       : 'bg-obsidian/60 text-slate-500 border-slate-400/10 line-through'
-                  }`}
+                    }`}
                 >
                   <span
                     className="w-2 h-2 rounded-full shrink-0"
@@ -824,9 +844,8 @@ export const SkiMap: React.FC<SkiMapProps> = ({
                 type="button"
                 data-filter={item.key}
                 onClick={() => onChangeFilter(item.key)}
-                className={`px-2.5 py-1 rounded-lg text-xs font-bold transition-colors ${
-                  active ? 'bg-safety text-obsidian' : 'text-slate-300 hover:text-white'
-                }`}
+                className={`px-2.5 py-1 rounded-lg text-xs font-bold transition-colors ${active ? 'bg-safety text-obsidian' : 'text-slate-300 hover:text-white'
+                  }`}
               >
                 {item.desktopLabel}
               </button>
@@ -843,9 +862,8 @@ export const SkiMap: React.FC<SkiMapProps> = ({
                 type="button"
                 data-map-style={key}
                 onClick={() => onChangeMapStyle(key)}
-                className={`style-pill px-2.5 py-1 rounded-lg text-xs font-bold transition-colors ${
-                  active ? 'bg-glacier text-obsidian' : 'text-slate-300 hover:text-white'
-                }`}
+                className={`style-pill px-2.5 py-1 rounded-lg text-xs font-bold transition-colors ${active ? 'bg-glacier text-obsidian' : 'text-slate-300 hover:text-white'
+                  }`}
               >
                 {MAP_STYLES[key].label}
               </button>
@@ -891,9 +909,8 @@ export const SkiMap: React.FC<SkiMapProps> = ({
         id="btn-mobile-fit"
         type="button"
         onClick={fitAllResorts}
-        className={`md:hidden fixed right-3 z-20 px-3 py-2 rounded-xl glass-dark text-[11px] font-bold text-glacier flex items-center gap-1.5 transition-all ${
-          sheetState === 'peek' ? 'opacity-100' : 'opacity-0 pointer-events-none'
-        }`}
+        className={`md:hidden fixed right-3 z-20 px-3 py-2 rounded-xl glass-dark text-[11px] font-bold text-glacier flex items-center gap-1.5 transition-all ${sheetState === 'peek' ? 'opacity-100' : 'opacity-0 pointer-events-none'
+          }`}
         style={{ bottom: '222px' }}
       >
         <Maximize2 className="w-3.5 h-3.5" />

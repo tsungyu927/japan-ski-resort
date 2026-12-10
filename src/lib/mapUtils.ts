@@ -36,12 +36,17 @@ export const MAP_STYLES: Record<
 
 export const TRAIL_DIFFICULTY_META: Record<
   TrailDifficulty,
-  { label: string; color: string }
+  { label: string; color: string; textColor: string; borderColor ?: string }
 > = {
-  easy: { label: '初級', color: '#22C55E' },
-  intermediate: { label: '中級', color: '#38BDF8' },
-  advanced: { label: '高級', color: '#F43F5E' },
-  freeride: { label: '非壓雪', color: '#F59E0B' },
+  easy: { label: '初級', color: '#22C55E', textColor: '#0C1117' },
+  intermediate: { label: '中級', color: '#EF4444', textColor: '#FFFFFF' },
+  advanced: {
+    label: '高級',
+      color: '#111827',
+        textColor: '#F8FAFC',
+          borderColor: 'rgba(226, 232, 240, 0.55)',
+  },
+  freeride: { label: '非壓雪', color: '#F59E0B', textColor: '#0C1117' },
 };
 
 export const POI_CATEGORY_META: Record<
