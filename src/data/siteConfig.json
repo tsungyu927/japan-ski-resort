@@ -1,0 +1,33 @@
+{
+  "siteTitle": "越後湯澤單板滑雪地圖誌",
+  "siteSubtitle": "2026–27 互動雪場攻略",
+  "season": "2026-27",
+  "lastUpdated": "2026-12-09",
+  "defaultResortId": "iwappara",
+  "defaultPkIds": [
+    "iwappara",
+    "ishiuchi"
+  ],
+  "initialMapView": {
+    "desktopCenter": [
+      138.816,
+      36.942
+    ],
+    "desktopZoom": 11.2,
+    "mobileCenter": [
+      138.818,
+      36.935
+    ],
+    "mobileZoom": 10.6,
+    "pitch": 15
+  },
+  "station": {
+    "id": "echigo-yuzawa",
+    "name": "越後湯澤車站",
+    "nameJa": "越後湯沢駅",
+    "lat": 36.93592,
+    "lng": 138.80964,
+    "shinkansenFromTokyo": "上越新幹線約 70–80 分鐘",
+    "hubSummary": "越後湯澤核心交通樞紐。東口為六大雪場接駁巴士與往苗場路線公車主要乘車處；站內「CoCoLo 湯澤」設有ぽんしゅ館清酒博物館、酒風呂溫泉與名產爆彈飯糰，滑完雪候車最適合補給休息。"
+  }
+}

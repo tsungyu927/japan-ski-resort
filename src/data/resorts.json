@@ -1,0 +1,524 @@
+[
+  {
+    "id": "iwappara",
+    "name": "岩原滑雪場",
+    "nameJa": "岩原スキー場",
+    "nameEn": "IWAPPARA SKI RESORT",
+    "areaLabel": "新潟縣湯澤町",
+    "elevation": "400m – 985m",
+    "courseCount": 20,
+    "difficultySplit": {
+      "beginner": 40,
+      "intermediate": 40,
+      "advanced": 20
+    },
+    "webPrice": 5500,
+    "shortNightLabel": "17:00–19:00",
+    "shortNightSub": "週六至 20:00",
+    "shortLabel": "岩原",
+    "lat": 36.93889,
+    "lng": 138.84444,
+    "shuttleTime": "約 10–15 分鐘",
+    "shuttleMinutes": 12,
+    "sTurnRating": 5,
+    "sTurnLabel": "★★★★★ 單板 S-turn 練功首選",
+    "pinTier": "top",
+    "pinColor": "#059669",
+    "hasNightSki": true,
+    "nightSkiBadge": "支援夜滑（至 19:00／週六至 20:00）",
+    "seasonPeriod": "2026/12/19（六）– 2027/3/28（日）",
+    "dayHours": "08:00 – 17:00（平假日同時間）",
+    "nightHours": "17:00 – 19:00（平日・週日・連假末日）／ 17:00 – 20:00（週六）；期間 2026/12/19 – 2027/3/27（3/28 無夜滑）",
+    "adultOneDayTicket": "¥5,500（日間一日券）／ ¥5,800（一日券＋含夜滑）／ ¥1,500（夜滑券）",
+    "adultOneDayPrice": 5500,
+    "ticketTips": "「一日券＋」僅加價 ¥300 即可一路滑到夜滑結束，CP 值極高；下午 13:00 後進場另有午後＆夜滑聯票 ¥4,500。",
+    "specialAlert": "",
+    "sTurnStrategy": {
+      "summary": "擁有最大寬度達 200 公尺的超寬扇形緩斜坡，坡度均勻且視野毫無壓迫感，是單板新手擺脫落葉飄、建立連續 S-turn 換刃節奏的聖地。",
+      "recommendedRuns": [
+        {
+          "name": "主雪道（メインバーン / Main Burn）",
+          "specs": "1,200m・寬 200m・最大 12°／平均 10°・支援夜滑",
+          "tip": "岩原招牌寬廣緩坡，壓雪極平整，最核心的 S-turn 連續換刃練習場。"
+        },
+        {
+          "name": "寬廣雪道（ワイドバーン / Wide Burn）",
+          "specs": "1,200m・寬 150m・最大 12°／平均 10°",
+          "tip": "最小斜度僅 6°，容錯率超高，適合剛開始學換刃或調整重心姿勢。"
+        },
+        {
+          "name": "格蘭德雪道（グランドバーン / Grand Burn）",
+          "specs": "650m・寬 80m・最大 14°／平均 10°・支援夜滑",
+          "tip": "緊鄰中腹 RC2 入口，坡面平順無凹凸，適合熱身與夜滑欣賞湯澤街景燈火。"
+        },
+        {
+          "name": "西側雪道（ウエストコース / West Course）",
+          "specs": "650m・寬 80m・最大 23°／平均 14°・支援夜滑",
+          "tip": "進階練習推薦！中斜面寬闊無扭曲，可練習加快 S-turn 節奏與刻滑穩定度。"
+        }
+      ],
+      "routeTip": "搭免費接駁車務必坐到「中腹 Resort Center 2（RC2）」下車！若在山麓 RC1 下車，回程終點需滑過中級的「前側雪道（フロントコース，最大 22°）」，對純初學者較吃力；進階後可挑戰山頂 4,000m 林間長滑（クルーズコース）。"
+    },
+    "trailMap": {
+      "mapType": "jpg",
+      "trailMapUrl": "https://surfsnow.jp/real_img/r0298/course_pic_r0298.jpg",
+      "officialMapPage": "https://iwa-ppara.com/gelande/"
+    },
+    "access": {
+      "shinkansen": "東京 → 越後湯澤站約 75–80 分鐘",
+      "boardingLocation": "越後湯澤站東口（出新幹線閘門右轉下 1F，出東口沿右側拱廊過斑馬線至「東口案內所」前搭車）",
+      "shuttleDuration": "約 9 分鐘抵山麓 RC1、約 15 分鐘抵中腹 RC2",
+      "reservation": "定期接駁班次免預約（免費搭乘）",
+      "shuttleWarning": "末班車避坑警告：免費接駁車自中腹 RC2 發車返回越後湯澤站，平日末班 17:30、週末假日末班 18:20，均早於夜滑結束（19:00／20:00）！滑夜滑後無免費接駁車，需自費搭計程車或步行約 15 分鐘至 JR 上越線「岩原滑雪場前」站（請留意在來線末班時刻）。"
+    },
+    "rentals": {
+      "shopName": "SALOMON RENTAL STATION（中腹 RC2 ＆ 山麓 RC1 內）",
+      "hours": "07:30 – 夜滑結束（平日・週日 19:00 ／ 週六 20:00）",
+      "prices": "單板套組（板＋雪靴）1 日 ¥5,000（2 日 ¥8,000）／ 全套（含雪衣褲）1 日 ¥8,500；平日提供「Free Change 護照」可切換單板、雙板與雪上滑步車。",
+      "tips": "支援出發前線上預約填寫資料；強烈建議把雪具宅配或租借點選在「中腹 RC2」，出門即達緩坡主雪道。",
+      "accessoryWarning": "貼身配件提醒：手套、雪鏡、毛帽等小配件完全不提供租借，請務必自備或於 RC1／RC2 商店現場購買。"
+    },
+    "officialUrl": "https://iwa-ppara.com/",
+    "shortDayLabel": "08:00–17:00",
+    "shortDaySub": "平假日同時間",
+    "pinHighlight": "S-Turn 5★",
+    "shuttleShortTag": "越後湯澤站免費接駁",
+    "keyRiskSummary": "免費接駁 17:30／18:20 早於夜滑結束",
+    "trailMapNote": "可點擊放大或於官網檢視全區 20 條雪道與中腹 RC2 位置"
+  },
+  {
+    "id": "kandatsu",
+    "name": "神立高原滑雪場",
+    "nameJa": "神立スノーリゾート",
+    "nameEn": "KANDATSU SNOW RESORT",
+    "areaLabel": "新潟縣湯澤町",
+    "elevation": "460m – 1,000m",
+    "courseCount": 16,
+    "difficultySplit": {
+      "beginner": 35,
+      "intermediate": 45,
+      "advanced": 20
+    },
+    "webPrice": 5300,
+    "shortNightLabel": "18:00–02:00",
+    "shortNightSub": "週五六＆假日前夕",
+    "shortLabel": "神立",
+    "lat": 36.91139,
+    "lng": 138.8125,
+    "shuttleTime": "約 7 分鐘",
+    "shuttleMinutes": 7,
+    "sTurnRating": 4,
+    "sTurnLabel": "★★★★☆ 寬長中緩坡＋Step On 體驗",
+    "pinTier": "great",
+    "pinColor": "#2563EB",
+    "hasNightSki": true,
+    "nightSkiBadge": "週末跨夜滑至 02:00（限週五六＆假日前夕）",
+    "seasonPeriod": "2026/12/19（六）– 2027/3/28（日）主雪季（春季延長至 2027/4/11）",
+    "dayHours": "平日 08:00 – 16:00 ／ 週末假日・新年（12/30–1/3）07:00 – 16:00",
+    "nightHours": "18:00 – 翌 02:00（限週五、週六、假日前夕與跨年 12/29–1/2；期間 2026/12/18 – 2027/3/27）",
+    "adultOneDayTicket": "平日・週日現場 ¥5,800（WEB 事前 ¥5,300）／ 週六・特定日現場 ¥6,800（WEB 事前 ¥5,800）／ 夜滑券 ¥4,900",
+    "adultOneDayPrice": 5800,
+    "ticketTips": "前一日以前於官網 WEB 購票可省 ¥500–¥1,000！平日另有「一日券＋神之湯 2 小時泡湯組」¥6,500 與「平日女性優惠（含面膜與可麗餅／泡湯）」¥3,800。",
+    "specialAlert": "",
+    "sTurnStrategy": {
+      "summary": "100% 天然雪且為東北向背陽坡，雪質鬆軟不易結冰。主雪道寬達 50 公尺、長度 1,100 公尺，高速四人纜車迴轉率極高，非常適合高密度反覆刷趟練功。",
+      "recommendedRuns": [
+        {
+          "name": "波魯克斯雪道（ポルックス / Pollux）",
+          "specs": "1,100m・平均寬 50m・最大 12°／平均 10°・支援夜滑",
+          "tip": "神立最核心主雪道！搭 B 纜車即可反覆刷趟，坡面寬直穩定，最適合把 S-turn 練成反射動作。"
+        },
+        {
+          "name": "織女星下山道（ベガ / Vega）",
+          "specs": "平均 6°・最大 10°・支援夜滑",
+          "tip": "滑回基地大樓的平緩下山雪道，適合初段暖身或收尾緩和練習。"
+        },
+        {
+          "name": "北極星（ポラリス / Polaris）",
+          "specs": "寬緩林間道・支援夜滑",
+          "tip": "Vega 上方分流出的緩坡，人潮更少、安心練習細部換刃控制。"
+        },
+        {
+          "name": "仙女座 → 南河三（アンドロメダ → プロキオン）",
+          "specs": "合計可串聯 2,500m・最大 16°–20°・平均 12°–15°",
+          "tip": "進階串聯路線！搭 D 纜車從山頂一路接 Pollux 下來，體驗 2.5 公里不間斷長滑。"
+        }
+      ],
+      "routeTip": "抵達 GROUND BASE 後需先搭 A 纜車（戸沢雙人纜車）上至主雪場區，接著整天以高速四人 B 纜車刷 Pollux 為主力；旁邊的卡斯托爾（カストル）雪道設有初中級友善地形公園（Park），S-turn 穩固後可順道體驗小跳台與箱子。"
+    },
+    "trailMap": {
+      "mapType": "jpg",
+      "trailMapUrl": "https://surfsnow.jp/real_img/r0083/course_pic_r0083.jpg",
+      "officialMapPage": "https://www.kandatsu.com/course-guide/"
+    },
+    "access": {
+      "shinkansen": "東京 → 越後湯澤站約 66–70 分鐘",
+      "boardingLocation": "越後湯澤站東口搭乘神立免費直達接駁巴士",
+      "shuttleDuration": "約 7 分鐘（六大雪場中距離車站最快！）",
+      "reservation": "免預約（雪季每日運行，配合日間班表）",
+      "shuttleWarning": "末班車避坑警告：免費接駁車僅配合日間與黃昏時段（末班約 16:40–17:50 左右發車，早於 18:00–翌 02:00 的深夜夜滑）！夜間無接駁巴士回越後湯澤站，若打算挑戰凌晨 02:00 夜滑，必須預約館內 4F「神之湯（神の湯）」過夜休息室，或自行開車／搭計程車。"
+    },
+    "rentals": {
+      "shopName": "KSR RENTAL SHOP（GROUND BASE 3F）",
+      "hours": "平日 07:45–16:30 ／ 週末假日 06:45–16:30 ／ 夜滑營業日 17:45–翌 02:30",
+      "prices": "單板套組（板＋雪靴）平日 ¥6,000／假日 ¥6,500；全套（含雪衣褲）平日 ¥10,000／假日 ¥10,500；半日與夜滑另有優惠價。",
+      "tips": "全線單板皆為 Burton，且全面標配最新「Burton Step On® 快穿固定器」（雙板為 Salomon）！無需事前預約，現場櫃檯填單領取；若 Step On 旺季缺碼則提供傳統綁帶款。現場支援單雙板中途切換（手續費 ¥1,000）。",
+      "accessoryWarning": "貼身配件提醒：手套、雪鏡、毛帽皆不提供租借！租借櫃檯僅販售「三件組 ¥4,000」（不可單買），建議自備最划算。"
+    },
+    "officialUrl": "https://www.kandatsu.com/",
+    "shortDayLabel": "08:00–16:00",
+    "shortDaySub": "假日提早 07:00 開",
+    "pinHighlight": "夜滑 02:00",
+    "shuttleShortTag": "越後湯澤站免費接駁",
+    "keyRiskSummary": "02:00 跨夜滑無接駁車（需神之湯過夜）",
+    "trailMapNote": "可點擊放大核對 A／B／D 纜車與 Pollux 主雪道動線"
+  },
+  {
+    "id": "maiko",
+    "name": "舞子滑雪渡假村",
+    "nameJa": "舞子スノーリゾート",
+    "nameEn": "MAIKO SNOW RESORT",
+    "areaLabel": "新潟縣南魚沼市",
+    "elevation": "260m – 920m",
+    "courseCount": 26,
+    "difficultySplit": {
+      "beginner": 40,
+      "intermediate": 40,
+      "advanced": 20
+    },
+    "webPrice": 7300,
+    "shortNightLabel": "15:30–20:00",
+    "shortNightSub": "週六日限定（至 3/13）",
+    "shortLabel": "舞子",
+    "lat": 36.97028,
+    "lng": 138.81556,
+    "shuttleTime": "約 20–30 分鐘",
+    "shuttleMinutes": 25,
+    "sTurnRating": 5,
+    "sTurnLabel": "★★★★★ 6,000m 緩坡續航練功神場",
+    "pinTier": "top",
+    "pinColor": "#059669",
+    "hasNightSki": true,
+    "nightSkiBadge": "週六日限定夜滑（2026/12/29–2027/3/13）",
+    "seasonPeriod": "2026/12/19（六）– 2027/3/28（日）",
+    "dayHours": "平日 08:30 – 16:45（箱纜 08:30–15:00）／ 週末假日・特定日 08:00 – 16:45（箱纜 08:00–15:30）",
+    "nightHours": "週六・1/10：15:30 – 20:00 ／ 週日・12/29–1/1：15:30 – 19:00（期間 2026/12/29 – 2027/3/13，平日無夜滑）",
+    "adultOneDayTicket": "成人一日券 ¥7,300 ／ 5 小時券 ¥6,800 ／ 夜滑券 ¥2,300",
+    "adultOneDayPrice": 7300,
+    "ticketTips": "週末人多時可加購「箱纜優先通道券 ¥2,500」免排長隊；學齡前幼童每位成人可免費帶 2 名滑行。",
+    "specialAlert": "",
+    "sTurnStrategy": {
+      "summary": "共 26 條雪道分為舞子區、長峰區、奧添地區三大板塊，擁有越後湯澤代表性的「6,000 公尺超長緩坡（平均 6°）」，能一口氣把 S-turn 肌肉記憶與續航力練到滿。",
+      "recommendedRuns": [
+        {
+          "name": "奧添地＋長峰 跑跑雪道（ランランコース / RunRun Course）",
+          "specs": "全長約 6,000m（O3 1,000m + N3 5,000m）・最大 10°／平均 6°",
+          "tip": "搭舞子箱纜直攻山頂後一路滑回山麓的經典長征！部分路段坡度平緩，單板務必保持流暢 S-turn 帶速，避免停板脫鞋。"
+        },
+        {
+          "name": "舞子區天堂雪道（M19 パラダイスコース / Paradise）",
+          "specs": "760m・最大 15°／平均 10°・位於舞子高原飯店前",
+          "tip": "寬敞平緩的主力練習坡，旁邊還有更緩的 Kinder（M20，930m）與 Bambi（M22，1,430m），非常適合重複修正動作。"
+        },
+        {
+          "name": "長峰飛馳雪道（N11 ビュンビュン / ByunByun）",
+          "specs": "800m・最大 17°／平均 10°",
+          "tip": "大寬坡中緩雪道，視野開闊且轉彎半徑大，S-turn 穩定後最適合練習流暢的大彎巡航。"
+        },
+        {
+          "name": "奧添地太陽雪道（O8 サンサン / SunSun）",
+          "specs": "300m・最大 13°／平均 10°",
+          "tip": "山頂奧添地區的寬闊壓雪坡，雪質最乾爽，適合嘗試基礎刻滑（Carving）。"
+        }
+      ],
+      "routeTip": "日歸滑雪客請搭 B 線接駁車前往「日歸滑雪中心（長峰／奧添地區側）」，一早直接搭舞子箱纜上山頂刷 6,000m 跑跑雪道；若想專攻超級寬緩坡或週六日夜滑，則搭 A 線到「舞子高原飯店（舞子區側）」。"
+    },
+    "trailMap": {
+      "mapType": "jpg",
+      "trailMapUrl": "https://surfsnow.jp/real_img/r0020/course_pic_r0020.jpg",
+      "officialMapPage": "https://www.maiko-resort.com/winter/gelande.html"
+    },
+    "access": {
+      "shinkansen": "東京 → 越後湯澤站約 70–75 分鐘",
+      "boardingLocation": "越後湯澤站東口右側約 80m「廣域觀光停車場」搭免費接駁巴士（依路線區分 A 線往飯店／B 線往日歸中心）",
+      "shuttleDuration": "A 線至舞子高原飯店約 20 分鐘 ／ B 線至日歸滑雪中心約 30 分鐘",
+      "reservation": "日間雙線皆免預約（僅 18:20 飯店直達班為住客當日預約制）",
+      "shuttleWarning": "末班車避坑警告：日歸滑雪中心（B 線）返程末班車平日 17:40、週末假日 18:10；舞子高原飯店（A 線）平日末班 17:40，週末夜滑期間（至 3/13）加開 19:15（週日）與 20:15（週六）自飯店發車。注意兩區聯絡纜車於 16:30–17:00 關閉，且 3 月初平日無夜滑！"
+    },
+    "rentals": {
+      "shopName": "日歸滑雪中心 2F ＆ 舞子高原飯店「Brand Viking（ブランドバイキング）」",
+      "hours": "日歸中心：平日 08:00–17:00／假日 07:30–17:00；飯店：平日 08:30–17:00／夜滑日延至 19:00–20:00",
+      "prices": "單板套組（板＋雪靴）1 日 ¥5,800（5 小時 ¥5,300）／ 雪衣褲 1 日 ¥5,000 ／ 安全帽 ¥1,000。",
+      "tips": "免預約現場辦理！日歸滑雪中心與舞子高原飯店店內導入「Brand Viking」制度，租借時間內可不限次數免費更換全球各大品牌雪板，甚至上午滑單板、下午免費換雙板。",
+      "accessoryWarning": "貼身配件提醒：手套、雪鏡、毛帽與雪靴皆無租借服務，請自備或於現場商店購買。"
+    },
+    "officialUrl": "https://www.maiko-resort.com/winter.html",
+    "shortDayLabel": "08:30–16:45",
+    "shortDaySub": "假日 08:00 開",
+    "pinHighlight": "6,000m 緩坡",
+    "shuttleShortTag": "東口廣域停車場免費接駁",
+    "keyRiskSummary": "B 線平日末班 17:40・聯絡纜車 16:30 停",
+    "trailMapNote": "可點擊放大檢視奧添地、長峰與舞子三大區域聯絡動線"
+  },
+  {
+    "id": "ishiuchi",
+    "name": "石打丸山滑雪場",
+    "nameJa": "石打丸山スキー場",
+    "nameEn": "ISHIUCHI MARUYAMA",
+    "areaLabel": "新潟縣南魚沼市",
+    "elevation": "256m – 920m",
+    "courseCount": 25,
+    "difficultySplit": {
+      "beginner": 35,
+      "intermediate": 40,
+      "advanced": 25
+    },
+    "webPrice": 7900,
+    "shortNightLabel": "16:00–20:00",
+    "shortNightSub": "3 月限週五六＆假日前夕",
+    "shortLabel": "石打丸山",
+    "lat": 36.97611,
+    "lng": 138.79472,
+    "shuttleTime": "約 10 分鐘",
+    "shuttleMinutes": 10,
+    "sTurnRating": 5,
+    "sTurnLabel": "★★★★★ 初日石 H2 寬敞少人＋最強夜滑",
+    "pinTier": "top",
+    "pinColor": "#059669",
+    "hasNightSki": true,
+    "nightSkiBadge": "魚沼夜景最強夜滑（3 月限週五六＆假日前夕）",
+    "seasonPeriod": "2026/12/18（五）– 2027/4/4（日）（北口至 2027/3/28）",
+    "dayHours": "08:30 – 17:00（The Veranda 露台＆Snow Park 10:00 – 16:00）",
+    "nightHours": "16:00 – 20:00（12/26–2/27 每日營業；3 月僅週五、週六、假日前夕；初日石口限 2/27 前每週六）",
+    "adultOneDayTicket": "Flex 8.5 小時券 現場 ¥8,500（WEB 一般 ¥7,900／國內浮動 ¥5,200–¥6,800）／ 初日石區一日券 ¥5,500",
+    "adultOneDayPrice": 7900,
+    "ticketTips": "週日只練基礎強烈推薦買「初日石區域券（ハツカ石エリア券）¥5,500」，立省 ¥3,000 且人少清幽！買全場 8.5 小時彈性券可橫跨日間與夜滑，山頂亦可接通 GALA 湯澤（需三山共通券）。",
+    "specialAlert": "2027 年 2 月 28 日（週日）起夜滑改為僅限「週五、週六、假日前夕」開放！且夜滑期間中央口與初日石口雪道並不相通，安排晚間滑行時請務必確認營業日與搭車入口。",
+    "sTurnStrategy": {
+      "summary": "擁有 25+ 條雪道與廣闊山腹地形，兼具「人少寬敞的初日石新手練功區」與「銀座／日出線超長中緩巡航道」，更有配備加熱座椅與十人廂車的 Sunrise Express 複合纜車。",
+      "recommendedRuns": [
+        {
+          "name": "初日石家庭雪道（ハツカ石ファミリーゲレンデ / 舊稱 H2・C-2/C-3 纜車）",
+          "specs": "420m・最大 15°／平均 9°・位於南側初日石口",
+          "tip": "週末避開人潮首選！視野開闊、斜度溫柔一致，單板 S-turn 練習絕佳，幾乎不會被高速玩家擦身驚嚇。"
+        },
+        {
+          "name": "日出線（サンライズライン / Sunrise Line）",
+          "specs": "1,350m・最大 18°／平均 12°・支援夜滑",
+          "tip": "石打丸山單條最長主線！搭 Sunrise Express 舒適直上，一路流暢滑下 1.35 公里，練習長距離換刃節奏。"
+        },
+        {
+          "name": "銀座雪道（銀座ゲレンデ / Ginza）",
+          "specs": "670m・最大 18°／平均 12°・支援夜滑",
+          "tip": "石打丸山人氣最旺的寬廣大斜坡，坡度適中、雪道寬度充裕，適合做大幅度優美 S-turn。"
+        },
+        {
+          "name": "天堂雪道 → 中央斜滑降（パラダイス → 中央斜滑降）",
+          "specs": "合計約 1,300m・平均 9°–10°",
+          "tip": "中腹連接至中央口高速三人纜車的超長初級組合路線，也可由此接往「ハツカ石バイパス」回初日石。"
+        }
+      ],
+      "routeTip": "週日進場推薦直接到「初日石口」專攻 C-2／C-3 家庭雪道（可購 ¥5,500 區域券），避開中央口尖峰排隊；平日再改由「中央口」體驗 Sunrise Express 複合纜車、The Veranda 網美雪景露台與銀座寬坡。"
+    },
+    "trailMap": {
+      "mapType": "pdf",
+      "trailMapUrl": "https://ishiuchi.or.jp/winter/wp/wp-content/uploads/2025/12/25-26_ysl%EF%BC%86ishiuchi_%E3%83%9E%E3%83%83%E3%83%97.pdf",
+      "officialMapPage": "https://ishiuchi.or.jp/winter/ski/lift-course/"
+    },
+    "access": {
+      "shinkansen": "東京 → 越後湯澤站約 75–80 分鐘",
+      "boardingLocation": "越後湯澤站東口巴士圓環搭乘「石打丸山自社免費接駁巴士」（往中央口 Resort Center／初日石口）；另有四雪場聯營巴士（2026–27 冬季 12/24–3/22 為付費運行）",
+      "shuttleDuration": "約 10 分鐘",
+      "reservation": "免預約",
+      "shuttleWarning": "末班車與分區避坑警告：石打丸山共有「中央口、北口（觀光口）、初日石口」三大基地，夜滑時段中央口與初日石口無法滑行互通！初日石口返程班次較中央口少，務必先拍下現場站牌末班車時刻（16:54–20:37 依季節與平假日變動）。"
+    },
+    "rentals": {
+      "shopName": "中央口 Resort Center 官方租借（Burton／Rossignol）＆ 初日石口周邊雪具店（レンタルたかの等）",
+      "hours": "08:00 – 17:00（夜滑日延長至 20:00）",
+      "prices": "官方中心單板基本組 1 日 ¥6,000（全套 ¥10,000）／ 進階 Performance 組 ¥8,000 ／ 夜滑基本組 ¥4,500；初日石口周邊民營店常有更親民方案。",
+      "tips": "中央口 Resort Center 設備極新且置物櫃更衣室寬敞；若從初日石口進出，推薦直接在入口旁的「レンタルたかの 初日石店」或「ハットリレンタル」租借最省步距。",
+      "accessoryWarning": "貼身配件提醒：手套、雪鏡、毛帽皆不提供租借，Central Resort Center 內設有用品店可現場購入。"
+    },
+    "officialUrl": "https://ishiuchi.or.jp/winter/",
+    "shortDayLabel": "08:30–17:00",
+    "shortDaySub": "露台＆Park 10:00–16:00",
+    "pinHighlight": "S-Turn 5★",
+    "shuttleShortTag": "越後湯澤站免費接駁",
+    "keyRiskSummary": "3 月夜滑僅限週五六＆假日前夕",
+    "trailMapNote": "含中央口、北口與初日石口全區雪道、Sunrise Express 與三山連接位置。"
+  },
+  {
+    "id": "gala",
+    "name": "GALA湯澤滑雪場",
+    "nameJa": "ガーラ湯沢スキー場",
+    "nameEn": "GALA YUZAWA SNOW RESORT",
+    "areaLabel": "新潟縣湯澤町",
+    "elevation": "358m – 1,181m",
+    "courseCount": 16,
+    "difficultySplit": {
+      "beginner": 35,
+      "intermediate": 45,
+      "advanced": 20
+    },
+    "webPrice": 7000,
+    "shortNightLabel": "無常態夜滑",
+    "shortNightSub": "日間至 16:30 止",
+    "shortLabel": "GALA",
+    "lat": 36.95089,
+    "lng": 138.79953,
+    "shuttleTime": "新幹線直達（越後湯澤 3 分／巴士 5–10 分）",
+    "shuttleMinutes": 5,
+    "sTurnRating": 4,
+    "sTurnLabel": "★★★★☆ 新幹線直結最省力・北區好練功",
+    "pinTier": "great",
+    "pinColor": "#2563EB",
+    "hasNightSki": false,
+    "nightSkiBadge": "無常態夜滑（日間 08:00–16:30）",
+    "seasonPeriod": "2026/12/19（六）– 2027/5/5（三）※12/12–12/18 僅觀光不可滑雪",
+    "dayHours": "08:00 – 16:30（12/12–12/18 僅觀光不可滑雪；下山箱纜 16:00 起尖峰擁擠）",
+    "nightHours": "無常態夜滑（日間 08:00 – 16:30）",
+    "adultOneDayTicket": "現場 ¥8,000 ／ WEB 事前優惠 ¥7,000 ／ 4 小時券 WEB ¥6,000",
+    "adultOneDayPrice": 7000,
+    "ticketTips": "務必於線上事先購買 WEB 券 ¥7,000（比現場省 ¥1,000）並於車站自動機台掃碼換票！",
+    "specialAlert": "⚠️ 2026–27 雪季重要異動：GALA「南區（南エリア）」本季全面暫停營業！包含 260 萬美元（260万ダラー）、Bronco（ブロンコ）、Eliza（イライザ）、Batman（バットマン）等雪道與連接湯澤高原的 Landau（ランドー）空中纜車全面停駛。本季中央區與北區正常開放；往返湯澤高原請改搭地面接駁巴士。",
+    "sTurnStrategy": {
+      "summary": "新幹線出閘口即達雪場中心，交通體力消耗為零。強烈建議安排「平日」前往，熱身後立刻切往人流較少、雪道寬整的「北區」專心練功。",
+      "recommendedRuns": [
+        {
+          "name": "中央區 娛樂雪道（エンターテイメント / Entertainment）",
+          "specs": "920m・最大 20°・初中級主線",
+          "tip": "中央區最受歡迎的寬闊平板坡，視野極佳，適合早上熱身找回 S-turn 感覺。"
+        },
+        {
+          "name": "中央區 旋律雪道（メロディ / Melody）",
+          "specs": "350m・最大 12°",
+          "tip": "緊鄰山頂 Cheers 休息站的初級短緩坡，剛穿好板起步最適合在此找平衡。"
+        },
+        {
+          "name": "北區 羅馬假期（ローマンホリデー / Roman Holiday）",
+          "specs": "720m・最大 15°・近北區連絡道",
+          "tip": "人潮明顯比中央區少！斜度溫和好控制速度，單板反覆練 S-turn 與小平花絕佳。"
+        },
+        {
+          "name": "北區 百老匯（ブロードウェイ / Broadway）",
+          "specs": "700m・最大 22°",
+          "tip": "北區壓雪平整的一枚大斜坡，中級者練習高速大彎 S-turn 與刻滑的隱密好去處。"
+        }
+      ],
+      "routeTip": "避坑提醒：中央區蜿蜒林道 Edelweiss（エーデルワイス）有髮夾彎且偏窄；下山雪道 Falcon（ファルコン，2,500m）下午常起包結冰且人潮擁擠，初學者請務必在 15:45 前改搭 Diligence 箱纜（ディリジャンス）下山最安全。"
+    },
+    "trailMap": {
+      "mapType": "pdf",
+      "trailMapUrl": "https://gala.co.jp/winter/wp-content/themes/gala_winter/img/gelande/course_map.pdf",
+      "officialMapPage": "https://gala.co.jp/winter/gelande/"
+    },
+    "access": {
+      "shinkansen": "東京搭上越新幹線直達「ガーラ湯沢駅」（約 71–75 分鐘）即達滑雪中心；越後湯澤站出發搭新幹線僅 3 分鐘",
+      "boardingLocation": "若住越後湯澤溫泉街，可於「越後湯澤站東口」搭四雪場聯營接駁巴士（藍色／橘色線）",
+      "shuttleDuration": "新幹線 3 分鐘 ／ 聯營接駁巴士約 5–10 分鐘",
+      "reservation": "新幹線直達班次建議事前劃位；2026–27 冬季（12/24–3/22）四雪場聯營接駁巴士採付費制",
+      "shuttleWarning": "返程避坑提醒：GALA 16:00–16:45 關門時段，下山箱纜、租借還裝櫃檯與車站閘門皆非常擁擠！建議 15:45 前提前下山還裝備，預留時間搭新幹線或末班接駁巴士回越後湯澤。"
+    },
+    "rentals": {
+      "shopName": "Cowabunga 滑雪中心官方租借區（Fischer／Ride）＆ PICK UP BOX",
+      "hours": "07:30 – 17:30（最後貸出 15:30；PICK UP BOX 取件 07:30–12:00）",
+      "prices": "成人標準單板 2 件組（板＋靴）1 日 ¥6,500 ／ 雪衣褲 1 日 ¥5,500 ／ 單租安全帽 ¥2,300 ／ 單租雪鏡 ¥1,800。",
+      "tips": "強烈推薦加價 ¥1,000 線上預訂「PICK UP BOX 無人快取櫃」（最晚前兩天中午預約），到場免排隊掃碼直接拿裝備上纜車！標準方案亦提供 1 次 ¥1,000 單雙板切換。",
+      "accessoryWarning": "貼身配件提醒：GALA 雖少數提供雪鏡租借（¥1,800），但手套（¥1,500）、毛帽（¥1,500）、脖圍（¥2,500）皆僅供購買不提供租借。"
+    },
+    "officialUrl": "https://gala.co.jp/winter/",
+    "shortDayLabel": "08:00–16:30",
+    "shortDaySub": "建議 15:45 前下山",
+    "pinHighlight": "新幹線 3分",
+    "shuttleShortTag": "新幹線直結 3 分",
+    "keyRiskSummary": "2026–27 南區與 Landau 空中纜車停駛",
+    "trailMapNote": "含中央區與北區全雪道、箱纜與設施位置；2026–27 季南區及 Landau 空中纜車停駛。"
+  },
+  {
+    "id": "naeba",
+    "name": "苗場滑雪場",
+    "nameJa": "苗場スキー場",
+    "nameEn": "NAEBA SKI RESORT",
+    "areaLabel": "新潟縣湯澤町",
+    "elevation": "900m – 1,789m",
+    "courseCount": 24,
+    "difficultySplit": {
+      "beginner": 35,
+      "intermediate": 40,
+      "advanced": 25
+    },
+    "webPrice": 9000,
+    "shortNightLabel": "17:00–20:00",
+    "shortNightSub": "每日營業（至 3/21）",
+    "shortLabel": "苗場",
+    "lat": 36.79444,
+    "lng": 138.77778,
+    "shuttleTime": "約 40–50 分鐘（付費公車）",
+    "shuttleMinutes": 45,
+    "sTurnRating": 4,
+    "sTurnLabel": "★★★★☆ 高海拔乾粉雪＋飯店前超寬緩坡",
+    "pinTier": "great",
+    "pinColor": "#2563EB",
+    "hasNightSki": true,
+    "nightSkiBadge": "2026/12/18–2027/3/21 每日夜滑至 20:00",
+    "seasonPeriod": "2026/12/18（五）– 2027/4/4（日）※龍纜車 Dragondola 12/26–3/22",
+    "dayHours": "08:00 – 17:00（2026/12/18 – 2027/3/21 含夜滑一路營業至 20:00；3/22 – 4/4 為 08:00 – 17:00）",
+    "nightHours": "17:00 – 20:00（2026/12/18 – 2027/3/21 每日營業，持苗場區域一日券即可直接滑夜滑）",
+    "adultOneDayTicket": "苗場區域一日券 ¥9,800（Seibu Prince 免費會員 ¥9,000）／ 連續 8 小時 ¥8,300 ／ 4 小時 ¥6,300 ／ Mt. Naeba 共通券 ¥11,800",
+    "adultOneDayPrice": 9000,
+    "ticketTips": "免費註冊「Seibu Prince Global Rewards」會員，現場購票可立即優惠 ¥800（¥9,000）；小學生以下全日免費！若不搭龍纜車去田代／神樂，買「苗場區域券」或「8 小時券 ¥8,300」更划算。",
+    "specialAlert": "非苗場王子大飯店住客無法搭乘免費接駁專車，請於越後湯澤站東口 1 號月台搭乘「南越後觀光巴士」（付費路線公車，車程約 40–50 分鐘）。",
+    "sTurnStrategy": {
+      "summary": "基地海拔即達 900 公尺、山頂 1,789 公尺，在三月春初季節仍保有六大雪場中最乾爽細緻的粉雪與好雪況，飯店前與火打區寬坡非常適合長程 S-turn 進階修煉。",
+      "recommendedRuns": [
+        {
+          "name": "第 4 高速纜車南側（D1 第4高速リフト南側）",
+          "specs": "821m・最大 13.4°／平均 8.5°",
+          "tip": "苗場王子飯店前最寬敞舒適的初級緩坡，雪況柔軟不痛，最適合暖身與穩固 S-turn 重心轉移。"
+        },
+        {
+          "name": "第 5 雪道（E1 第5ゲレンデ）",
+          "specs": "676m・最大 17.5°／平均 12.3°・支援夜滑",
+          "tip": "鄰近飯店的標準初級長坡，斜度比 D1 稍微有感，練換刃速度控制極佳。"
+        },
+        {
+          "name": "第 2 雪道（G1 第2ゲレンデ）",
+          "specs": "976m・最大 16.5°／平均 11.1°",
+          "tip": "火打／龍纜車側的近 1 公里長緩坡，人流往往比飯店正前方少，滑起來非常順暢。"
+        },
+        {
+          "name": "火打雪道（G2 火打ゲレンデ）",
+          "specs": "845m・最大 12.3°／平均 5.2°",
+          "tip": "極溫柔的長緩坡，適合新手放膽連貫動作、建立自信。"
+        }
+      ],
+      "routeTip": "上午先在飯店前 D1／E1 暖身，接著往右側移動至人較少的 G1／G2 連滑近一公里順暢 S-turn；有把握後可搭第 2 箱纜上山滑「大斜面～一般雪道（A1，全長 2,387m）」或去山頂「筍平（J1）」感受高海拔乾粉雪魅力。"
+    },
+    "trailMap": {
+      "mapType": "jpg",
+      "trailMapUrl": "https://surfsnow.jp/real_img/r0047/course_pic_r0047.jpg",
+      "officialMapPage": "https://www.princehotels.co.jp/ski/naeba/winter/coursemap/"
+    },
+    "access": {
+      "shinkansen": "東京 → 越後湯澤站約 75–80 分鐘",
+      "boardingLocation": "越後湯澤站東口 1 號公車月台搭乘「南越後觀光巴士（急行／普通路線公車往苗場・西武水晶）」",
+      "shuttleDuration": "約 40–50 分鐘（車資約 ¥700 級距，依路線與區間計算）",
+      "reservation": "公車免預約（現場排隊投現／購票）；飯店免費接駁專車僅限住宿旅客事前預約",
+      "shuttleWarning": "末班車避坑警告：日歸滑苗場最須注意公車班次！越後湯澤站往返苗場路線班距較長，返程末班路線巴士多在傍晚 17:45–19:00 左右開出（早於 20:30 夜滑結束），錯過搭計程車回車站車資約 ¥11,000！日歸客建議 16:30 前收裝下山。"
+    },
+    "rentals": {
+      "shopName": "日歸滑雪中心 Dorf「Brand Viking」＆ 南口「Salomon Station」（飯店 2/4/6 號館限住客）",
+      "hours": "08:00 – 17:00（南口假日 07:45 起；Dorf Brand Viking 營業期間 2026/12/26–2027/3/22）",
+      "prices": "單板套組（板＋雪靴）1 日 ¥7,500（5 小時 ¥6,500）／ 雪衣褲 1 日 ¥5,500 ／ 安全帽 ¥2,000。",
+      "tips": "想在日歸中心一次體驗多種品牌或中途切換雙板／單板，請務必選擇日歸中心 Dorf 內的「Brand Viking」（提供 Free Change System）；南口「Salomon Station」則不適用免費換板服務。",
+      "accessoryWarning": "貼身配件提醒：全館租借區皆不提供手套、毛帽與雪鏡租借，請自備或於館內商店選購。"
+    },
+    "officialUrl": "https://www.princehotels.co.jp/ski/naeba/",
+    "shortDayLabel": "08:00–17:00",
+    "shortDaySub": "12/18–3/21 連夜滑至 20:00",
+    "pinHighlight": "高海拔粉雪",
+    "shuttleShortTag": "東口 1 號付費公車",
+    "keyRiskSummary": "非飯店住客須搭東口 1 號付費公車",
+    "trailMapNote": "可點擊放大檢視飯店前 D1／E1、火打區與龍纜車位置"
+  }
+]
